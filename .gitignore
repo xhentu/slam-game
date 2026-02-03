@@ -1,0 +1,20 @@
+Environments
+
+venv/
+env/
+.env
+pycache/
+*.py[cod]
+*$py.class
+
+Distribution / packaging
+
+dist/
+build/
+*.egg-info/
+
+Pygame/System files
+
+*.log
+.vscode/
+.idea/
